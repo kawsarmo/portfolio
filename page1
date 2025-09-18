@@ -1,0 +1,28 @@
+echo "# portfolio" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/kawsarmo/portfolio.git
+git push -u origin main
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title> kawsar.com</title>
+    </head>
+    <body>
+        <h1> kawsar's portfolio</h1>
+        <hr>
+        <p> <em> kawsar mohamed is a writer, artist, and aspiring coder. she os currently studying for a bachaelors in individualized studies to combine her interests in art, writing, and technology. you can find her writing on <embed link="https://substack.com/home"> substack. she has been published in dreamgirlzine.blog and hopefully more! </em></p>
+        <h2> projects</h2>
+        <ul>
+            <li> samaale archive: <em> a website coded by kawsar that hosts a long term research project into somali culture past and present. </em></li>
+            <li> graphic designs/visual art: <em> kawsar has a backgrounnd in design and freelances in it. </em></li>
+            <li></li>
+        </ul>
+        <h2> publications </h2>
+        <h2> education</h2>
+    </body>
+   
+</html>
